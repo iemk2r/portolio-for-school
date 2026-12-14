@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bohdan Oksantiuk - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand">Bohdan Oksantiuk</a>
+            <div class="navbar-nav ms-auto flex-row gap-3">
+                <a class="nav-link" href="#minusta">Minusta</a>
+                <a class="nav-link" href="#projektit">Projektit</a>
+                <a class="nav-link" href="#yhteystiedot">Yhteystiedot</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="minusta" class="py-5 bg-white border-bottom">
+        <div class="container">
+            <h1 class="mb-3">Hei! Olen Bohdan Oksantiuk</h1>
+            <h5 class="mt-4">Taidot:</h5>
+            <div>
+                <span class="badge bg-primary me-1">HTML</span>
+                <span class="badge bg-primary me-1">CSS + Tailwind</span>
+                <span class="badge bg-primary me-1">Python</span>
+                <span class="badge bg-primary me-1">C++</span>
+                <span class="badge bg-primary me-1">PostgreSQL</span>
+                <span class="badge bg-primary me-1">JavaScript</span>
+                <span class="badge bg-primary me-1">Git</span>
+            </div>
+        </div>
+    </section>
+
+   <section id="projektit" class="py-5">
+        <div class="container">
+            <h2 class="mb-4">Projektit</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <img src="https://placehold.co/600x340/0d6efd/ffffff?text=System+Number+Calculator" class="card-img-top" alt="System Number Calculator">
+                        <div class="card-body">
+                            <h5 class="card-title">System Number Calculator</h5>
+                            <p class="card-text">
+                                Lukujärjestelmälaskin ja -muunnin, jolla voi muuntaa lukuja desimaali-, binääri-, oktaali- ja heksadesimaalijärjestelmien välillä.
+                            </p>
+                            <ul class="list-unstyled small">
+                                <li><strong>Teknologiat:</strong> C++</li>
+                                <li><strong>Oma rooli:</strong> Itsenäinen projekti (suunnittelu ja toteutus)</li>
+                                <li><strong>Mitä opin:</strong> Lukujärjestelmien muunnoslogiikkaa, syötteiden tarkistusta ja selkeän käyttöliittymän rakentamista.</li>
+                            </ul>
+                            <a href="https://github.com/iemk2r/System-Number-Calculator" target="_blank" class="btn btn-dark btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <img src="https://placehold.co/600x340/198754/ffffff?text=Team+Examin" class="card-img-top" alt="Team Examin">
+                        <div class="card-body">
+                            <h5 class="card-title">Team Examin</h5>
+                            <p class="card-text">
+                                Tiimityönä toteutettu verkkosovellus ja oppimisprojekti.
+                            </p>
+                            <ul class="list-unstyled small">
+                                <li><strong>Teknologiat:</strong> HTML, CSS + Tailwind, Git/GitHub</li>
+                                <li><strong>Oma rooli:</strong> Tiimityö (käyttöliittymän ja toiminnallisuuksien kehitys sekä Git-versionhallinta)</li>
+                                <li><strong>Mitä opin:</strong> Tiimityöskentelyä GitHubissa, haarojen (branch) käyttöä ja yhteisen koodin yhdistämistä.</li>
+                            </ul>
+                            <a href="https://github.com/iemk2r/team-examin" target="_blank" class="btn btn-dark btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="yhteystiedot" class="py-5 bg-white border-top">
+        <div class="container">
+            <h2 class="mb-3">Yhteystiedot</h2>
+            <p class="mb-1"><strong>Sähköposti:</strong> bodbka223@gmail.com</p>
+            <p class="mb-0"><strong>GitHub:</strong> <a href="https://github.com" target="_blank">https://github.com/iemk2r</a></p>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <small>Bohdan Oksantiuk</small>
+    </footer>
+
+</body>
+</html>
